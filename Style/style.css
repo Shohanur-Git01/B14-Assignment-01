@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+img {
+    width: 100%;
+}
+
+.btn {
+    color: white;
+    background-color: #1D4ED8;
+    padding: 12px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* ======================== nav start ======================== */
+
+.container-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    /* width: 1320px; */
+    /* height: 98px; */
+}
+
+.container-nav .logo {
+    width: 134px;
+    height: 44px;
+}
+
+.container-nav .nav_middle-btn ul {
+    display: flex;
+    gap: 30px;
+
+}
+
+/* ======================= nav end =========================== */
+/* ======================= banner part start ====================== */
+
+.container-banner {
+    height: 80vh;
+    overflow: hidden;
+    position: relative;
+    color: white;
+    text-align: center;
+}
+
+.container-banner .banner-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+
+.code-create {
+    margin: 60px 0;
+}
+
+.button-btn .btn {
+    color: white;
+    background-color: #1D4ED8;
+    padding: 12px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+
+/* ====================== banner part end ======================= */
+/* ====================== meet the speakers part start ======================= */
+.container-meet {
+    margin: 60px 0;
+}
+
+.container-meet h2 {
+    text-align: center;
+    font-size: 3rem;
+    font-family: bold;
+    margin: 40px 0;
+}
+
+.container-meet .main {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+}
+
+.container-meet .main .content .title {
+    font-family: semi-bold;
+    font-size: 12px;
+    margin-left: 15px;
+}
+
+.container-meet .main .content .name {
+    font-family: bold;
+    font-size: 20px;
+    margin-left: 15px;
+}
+
+.container-meet .main .content .leader-txt {
+    font-family: regular;
+    font-size: 14px;
+    margin-left: 15px;
+}
+
+/* ============= meet the speakers part end ================== */
+/* ============== secure your spot start ====================== */
+
+.secure-spot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.heading {
+    margin-bottom: 25px;
+}
+
+.heading h2 {
+    font-family: bold;
+    font-size: 48px;
+}
+
+.heading p {
+    font-family: regular;
+    font-size: 16px;
+}
+
+.secure-spot .container-secure {
+    width: 810px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* margin-left: 200px; */
+    margin-bottom: 80px;
+}
+
+.secure-spot .container-secure .pricing-details {
+    width: 243px;
+    height: 312px;
+    background-color: #E5E7EB;
+    padding: 25px;
+    border: 1px solid rgb(248, 248, 255);
+    border-radius: 10px;
+    position: relative;
+}
+
+.secure-spot .container-secure .pricing-details p {
+    font-family: regular;
+    font-size: 13px;
+}
+
+.secure-spot .container-secure .pricing-details h2 {
+    font-family: bold;
+    font-size: 44px;
+}
+
+.secure-spot .container-secure .pricing-details li {
+    font-family: regular;
+    font-size: 14px;
+    list-style: disc;
+}
+
+.secure-btn .btn {
+    width: 80%;
+    background-color: white;
+    color: #2563EB;
+    position: absolute;
+    top: 80%;
+}
+
+.secure-btn .btn:hover {
+    width: 80%;
+    background-color: #2563EB;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 80%;
+}
+
+/* ============== secure your spot end ====================== */
+/* ============== Something missing part start ====================== */
+
+.missing-part {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.missing-part .missing-container {
+    width: 95%;
+    height: 500px;
+    border-radius: 15px;
+    background-color: #ecddff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.missing-part .missing-container h2 {
+    font-family: bold;
+    font-size: 64px;
+    color: #7C3AED;
+}
+
+.missing-part .missing-container p {
+    font-family: bold;
+    font-size: 42px;
+    color: #7C3AED
+}
+
+/* ============== Something missing part end ====================== */
+/* ============== Footer part start ====================== */
+.footer {
+    width: 100%;
+    height: 80px;
+    padding: 0 35px;
+    background-color: #d3dcfd;
+}
+
+.footer-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-container h5 {
+    font-family: regular;
+    font-size: 16px;
+}
+
+.footer-container .right-txt {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-container .right-txt p {
+    font-family: regular;
+    font-size: 16px;
+}
+
+/* ==================== footer part end ====================== */
