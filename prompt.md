@@ -1,0 +1,1 @@
+Analyze this repository and explain the project structure, architecture, setup process, dependencies, and key workflows. Identify the main entry points and summarize how each major module works.
